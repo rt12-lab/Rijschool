@@ -1,0 +1,6 @@
+{
+  "name": "Rijschool Arena — Amsterdam-Zuidoost",
+  "description": "Moderne autorijschool in Amsterdam-Zuidoost met 4.9★ op Google, snelle start zonder wachtlijst en persoonlijke begeleiding richting je rijbewijs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
